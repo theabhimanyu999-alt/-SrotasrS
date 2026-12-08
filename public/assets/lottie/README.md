@@ -1,0 +1,1 @@
+# Srotas Lottie Assets Directory

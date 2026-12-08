@@ -1,0 +1,298 @@
+:root {
+  /* =========================================================================
+   * SROTAS DESIGN SYSTEM v1 TOKENS
+   * ========================================================================= */
+  --teal-950: #072F3A;
+  --teal-900: #0B3C49;
+  --teal-700: #0F5C6B;
+  --teal-500: #138A94;
+  --mint-300: #7EE0C3;
+  --mint-100: #D6F3EA;
+  --mint-50: #EAF7F4;
+  --surface: #F3F9F9;
+  --white: #FFFFFF;
+  --ink: #0B2B33;
+  --slate: #5B7480;
+  --line: #DCE8EA;
+  --coral: #E8503A;
+  --amber: #F4A62A;
+  --success: #1E9E6A;
+  --danger: #D64545;
+  --lilac-100: #ECE8FA;
+  --sky-100: #E3F1FB;
+  --rose-100: #FBE7EE;
+
+  /* Gradients */
+  --gradient-header: linear-gradient(160deg, #072F3A 0%, #0F5C6B 100%);
+  --gradient-aurora: linear-gradient(135deg, #7EE0C3, #138A94, #0F5C6B);
+  --gradient-deep: linear-gradient(160deg, #072F3A, #0F5C6B);
+  --gradient-card-glass: linear-gradient(135deg, rgba(255, 255, 255, 0.90), rgba(255, 255, 255, 0.72));
+
+  /* Layout & 4pt Grid */
+  --page-padding: 16px;
+  --card-gap: 12px;
+  --section-gap: 28px;
+  --max-content-width: 480px;
+
+  /* Radii */
+  --radius-chip: 999px;
+  --radius-button: 14px;
+  --radius-card: 18px;
+  --radius-hero: 28px;
+  --radius-sheet: 28px;
+  --radius-image: 16px;
+
+  /* Elevation */
+  --shadow-e1: 0 1px 2px rgba(7, 47, 58, 0.06);
+  --shadow-e2: 0 6px 18px rgba(7, 47, 58, 0.10);
+  --shadow-e3: 0 14px 36px rgba(7, 47, 58, 0.16);
+
+  /* Motion */
+  --dur-press: 120ms;
+  --dur-small: 200ms;
+  --dur-page: 320ms;
+  --dur-hero: 480ms;
+  --ease-srotas: cubic-bezier(0.2, 0.8, 0.2, 1);
+
+  /* Legacy Variable Aliases (preserves existing catalogue & screen styling) */
+  --color-bg: var(--surface);
+  --color-surface: var(--white);
+  --color-surface-2: var(--mint-50);
+  --color-teal: var(--teal-700);
+  --color-deep: var(--ink);
+  --color-aqua: var(--teal-500);
+  --color-mint: var(--mint-300);
+  --color-lime: var(--mint-300);
+  --color-teal-mid: var(--teal-500);
+  --color-pink: var(--rose-100);
+  --color-lilac: var(--lilac-100);
+  --color-muted: var(--slate);
+
+  --status-in-range: var(--success);
+  --status-caution: var(--amber);
+  --status-attention: var(--danger);
+
+  --radius-inner: var(--radius-image);
+  --radius-pill: var(--radius-chip);
+  --btn-height: 48px;
+  --margin-page: var(--page-padding);
+
+  --shadow-soft: var(--shadow-e1);
+  --shadow-elevated: var(--shadow-e2);
+  --shadow-glow-mint: 0 0 24px rgba(126, 224, 195, 0.35);
+
+  --font-stack: "Plus Jakarta Sans", "Noto Sans Devanagari", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+}
+
+.dark {
+  --surface: #0D1A20;
+  --white: #13252E;
+  --mint-50: #18323D;
+  --ink: #EAF4F5;
+  --slate: #97B0B9;
+  --line: #21404D;
+
+  --color-bg: var(--surface);
+  --color-surface: var(--white);
+  --color-surface-2: var(--mint-50);
+  --color-deep: var(--ink);
+  --color-muted: var(--slate);
+}
+
+html,
+body {
+  font-family: var(--font-stack);
+  line-height: 1.5;
+  color: var(--ink);
+  background-color: var(--surface);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  letter-spacing: -0.011em;
+  word-break: break-word;
+  overflow-wrap: break-word;
+}
+
+h1, h2, h3, h4, h5, h6, .font-heading {
+  font-family: var(--font-stack);
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+button,
+input,
+optgroup,
+select,
+textarea {
+  font-family: var(--font-stack);
+  line-height: 1.5;
+}
+
+/* Typography scale helpers (Design System Section 3) */
+.ds-display { font-size: 28px; font-weight: 800; line-height: 34px; }
+.ds-h1 { font-size: 22px; font-weight: 700; line-height: 28px; }
+.ds-h2 { font-size: 18px; font-weight: 700; line-height: 24px; }
+.ds-h3 { font-size: 16px; font-weight: 600; line-height: 22px; }
+.ds-body { font-size: 14px; font-weight: 500; line-height: 21px; }
+.ds-caption { font-size: 12px; font-weight: 500; line-height: 16px; }
+.ds-micro {
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+/* Glass & Elevation utilities */
+.glass-card {
+  background: rgba(255, 255, 255, 0.80);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.85);
+}
+
+.srotas-e1 { box-shadow: var(--shadow-e1); }
+.srotas-e2 { box-shadow: var(--shadow-e2); }
+.srotas-e3 { box-shadow: var(--shadow-e3); }
+
+/* Tabular figures for prices, lab metrics, times and counts */
+.tabular-nums,
+[data-tabular="true"] {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1;
+}
+
+/* Brand signature textures (Section 6) */
+.srotas-dot-grid {
+  background-image: radial-gradient(rgba(126, 224, 195, 0.14) 1.25px, transparent 1.25px);
+  background-size: 16px 16px;
+}
+
+.srotas-paper-grain {
+  background-image: radial-gradient(rgba(7, 47, 58, 0.03) 1px, transparent 0);
+  background-size: 8px 8px;
+}
+
+@keyframes srotasShimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.srotas-skeleton-shimmer {
+  background: linear-gradient(90deg, #E3EFF0 25%, #EEF6F7 50%, #E3EFF0 75%);
+  background-size: 200% 100%;
+  animation: srotasShimmer 1.2s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .srotas-skeleton-shimmer {
+    animation: none;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* =========================================================================
+ * DOCTORS v3 UNIFORM DESIGN SYSTEM TOKENS & HELPERS
+ * ========================================================================= */
+:root {
+  --font-fraunces: "Fraunces", Georgia, serif;
+  --shadow-doc-card: 0 1px 2px rgba(7, 47, 58, 0.06), 0 6px 18px rgba(7, 47, 58, 0.06);
+  --border-doc-inner: 1px solid rgba(7, 47, 58, 0.08);
+}
+
+.font-fraunces-italic,
+.doc-hero-accent {
+  font-family: "Fraunces", Georgia, serif;
+  font-style: italic;
+  font-weight: 600;
+  font-size: inherit;
+  line-height: inherit;
+  letter-spacing: -0.015em;
+}
+
+.doc-display {
+  font-size: 26px;
+  line-height: 30px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+  word-break: normal;
+  overflow-wrap: break-word;
+}
+
+.doc-title {
+  font-size: 22px;
+  line-height: 28px;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+  word-break: normal;
+  overflow-wrap: break-word;
+}
+
+.doc-section {
+  font-size: 18px;
+  line-height: 24px;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+  word-break: normal;
+  overflow-wrap: break-word;
+}
+
+.doc-card-title {
+  font-size: 16px;
+  line-height: 22px;
+  font-weight: 650;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+  word-break: normal;
+  overflow-wrap: break-word;
+}
+
+.doc-body {
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 400;
+  word-break: normal;
+  overflow-wrap: break-word;
+}
+
+.doc-small {
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 500;
+  word-break: normal;
+  overflow-wrap: break-word;
+}
+
+.doc-micro {
+  font-size: 11px;
+  line-height: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.doc-fee {
+  font-size: 16px;
+  line-height: 20px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.doc-card-surface {
+  border-radius: 20px;
+  box-shadow: var(--shadow-doc-card);
+  border: var(--border-doc-inner);
+}
+
+

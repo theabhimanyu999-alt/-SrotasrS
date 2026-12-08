@@ -1,0 +1,8 @@
+{
+  "name": "Remix Srotas for  workshop",
+  "description": "Delhi healthcare app prototype: lab tests, in-clinic doctor appointments, and connected care journeys",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

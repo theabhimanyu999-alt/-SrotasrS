@@ -1,0 +1,47 @@
+# Srotas Catalogue — Data Guide for AI Studio
+
+`srotas_catalogue.json` is the single source of truth for every test, package, browse row, scan and service in the app. Read this guide first, then the JSON.
+
+## Top-level keys
+| Key | What it is | Used for |
+|---|---|---|
+| `meta` | currency, demo flag, couple/family discounts, language rule, collection-fee note | global config |
+| `rules` | hard rules in plain words | obey in every screen |
+| `tiles` | 4 entry tiles (Blood Tests, Specialized Tests, Full Body Checkup, Scans & Imaging) with their `categories` | top tiles and landing pages |
+| `filterChips` | filter chips for package rows + rotating search placeholders | chips, search |
+| `homeSections` | 9 browse rows, each with `destinations` that already list live item ids | Home rows, destination pages |
+| `tests` | 170 individual tests (lab, scans, DNA) | Test detail, lists, search |
+| `packages` | 95 packages with `includes` (profiles) and `pricing` | Package cards and detail |
+| `services` | every Healthians-type service and Srotas status (Have / Build / Partner / In catalogue) | decide what to build or hide |
+| `benchmarks` | internal comparison with a competitor | INTERNAL ONLY. Never show in the app |
+
+## Test fields
+`id, tile, category, name, alsoKnownAs[], sample, fasting, fastingLabel, instructions, testsCount, measuredCount, calculatedCount, countLabel, reportHours, reportLabel, concerns[], organs[], lifestyle[], labRuns, mrp, price, discountPct, status, partnerNeeded (imaging | genetics | clinic | null), homeCollection, popular, reviewNote, parameters[] (name + Measured/Calculated, only for panels), inPackageIds[]`.
+- `testsCount` = number of results printed on the report (a panel like Liver Function Test = 12). Single tests = 1.
+- `popular:true` marks the rows for the "Popular Blood Tests" list.
+- `inPackageIds` powers "Also included in these packages" on a test page.
+
+## Package fields
+`id, name, tile, fullBodyTier, gender (Male|Female|All), ageBand, carePlan, concerns[], organs[], lifestyle[], season, whoFor, profilesCount, testsCount, measuredCount, calculatedCount, headlineLabel ("83 tests"), subLabel ("8 profiles"), countLabel (full text), fasting, reportHours, reportLabel, sampleTypes[], valueIfSeparate, mrp, price, discountPct, savingVsSeparate, pricing{single, coupleTotal, couplePerPerson, familyTotal4}, badges[], popular, homeCollection, partnerItemIds[], status, priceCheck, includes[] {testId,name,testsCount,calculatedCount}, testIds[]`.
+- `mrp` is the combined price if each test was bought separately; `discountPct` is the real bundle saving.
+- Show the member selector (1 / 2 couple / 4 family) only if `pricing.coupleTotal` is not null.
+- `homeCollection:false` means at least one item needs a partner centre: show a chip and "Request a callback".
+
+## homeSections
+Each row: `axis, title, uiNote, minLiveDestinations, showsOnHome, destinations[]`.
+Each destination: `title, slug, intro, imageSlot, minItemsToGoLive, liveTestIds[], livePackageIds[], live`.
+- Build the destination page directly from `liveTestIds` and `livePackageIds`.
+- Show a row only if `showsOnHome` is true; show a card only if `live` is true.
+- Image file name = `imageSlot`. If the file is missing use a brand gradient with an icon.
+
+## Pages these data build
+1. Blood Tests landing  2. Specialized Tests landing  3. Full Body Checkup landing  4. Scans & Imaging landing  5. Destination pages (concern, organ, lifestyle, season, care plan, tier, scan type)  6. Package detail  7. Test detail  8. Search.
+
+## Counting and pricing display
+- Card: `headlineLabel` big, `subLabel` small. Detail: `countLabel`. Inside the package: every `includes[]` profile with its own `testsCount` ("Liver Function Test (12 tests)").
+- Never show an app-wide total.
+- Price block: strike-through `mrp`, `price`, `discountPct`, and the line "vs booking separately".
+- Cart collection fee: keep the existing Rs 999 / Rs 149 rule on the cart total.
+
+## Demo data
+`meta.demoData` is true. Prices and `labRuns` are placeholders. Keep one flag so real values replace them later. Never show the word "demo" to users.

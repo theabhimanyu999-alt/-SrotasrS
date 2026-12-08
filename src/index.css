@@ -1,0 +1,54 @@
+@import "tailwindcss";
+@import "./theme/tokens.css";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Noto Sans Devanagari", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  --font-heading: "Plus Jakarta Sans", "Noto Sans Devanagari", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  --font-serif: "Plus Jakarta Sans", "Noto Sans Devanagari", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  --color-teal-950: #072F3A;
+  --color-teal-900: #0B3C49;
+  --color-teal-700: #0F5C6B;
+  --color-teal-500: #138A94;
+  --color-mint-300: #7EE0C3;
+  --color-mint-100: #D6F3EA;
+  --color-mint-50: #EAF7F4;
+  --color-surface: #F3F9F9;
+  --color-ink: #0B2B33;
+  --color-slate: #5B7480;
+  --color-line: #DCE8EA;
+  --color-coral: #E8503A;
+  --color-amber: #F4A62A;
+  --color-success: #1E9E6A;
+  --color-danger: #D64545;
+  --color-lilac-100: #ECE8FA;
+  --color-sky-100: #E3F1FB;
+  --color-rose-100: #FBE7EE;
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    line-height: 1.5;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    line-height: 1.5;
+    background-color: var(--surface);
+    color: var(--ink);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    line-height: 1.25;
+  }
+
+  button, input, select, textarea {
+    font-family: inherit;
+  }
+}

@@ -1,0 +1,146 @@
+slot_file_name,used_for,aspect_ratio,size_px,what_to_show
+tile_blood.png,Home intent tile illustration,1:1,400x400,Friendly illustration for Blood Tests
+tile_specialized.png,Home intent tile illustration,1:1,400x400,Friendly illustration for Specialized Tests
+tile_fullbody.png,Home intent tile illustration,1:1,400x400,Friendly illustration for Full Body Checkup
+tile_scans.png,Home intent tile illustration,1:1,400x400,Friendly illustration for Scans & Imaging
+hero_1.jpg,Home hero slide,16:9,1600x900,Campaign photo with space for headline left
+hero_2.jpg,Home hero slide,16:9,1600x900,Campaign photo with space for headline left
+hero_3.jpg,Home hero slide,16:9,1600x900,Campaign photo with space for headline left
+hero_4.jpg,Home hero slide,16:9,1600x900,Campaign photo with space for headline left
+hero_5.jpg,Home hero slide,16:9,1600x900,Campaign photo with space for headline left
+concern_fever.png,Health Concern,3:4,900x1200,"Fever: Tests to find the cause of fever: infection, malaria, dengue, typhoid and blood count."
+concern_std.png,Health Concern,3:4,900x1200,"STD: Confidential screening for HIV, syphilis and hepatitis B and C."
+concern_vitamins.png,Health Concern,3:4,900x1200,"Vitamins: Check vitamin D, B12, folate and key minerals that affect energy, bones and immunity."
+concern_diabetes.png,Health Concern,3:4,900x1200,"Diabetes: Track blood sugar, HbA1c and insulin resistance, and protect kidneys, eyes and heart."
+concern_heart.png,Health Concern,3:4,900x1200,"Heart: Cholesterol, inflammation and advanced markers that show heart-attack and stroke risk."
+concern_thyroid.png,Health Concern,3:4,900x1200,"Thyroid: Complete thyroid hormone and antibody tests for weight, mood, hair and energy changes."
+concern_kidney.png,Health Concern,3:4,900x1200,"Kidney: Kidney function, urine protein and electrolytes to catch kidney strain early."
+concern_allergy.png,Health Concern,3:4,900x1200,"Allergy: Blood allergy panels for food, dust, pollen, pets, insects and medicines."
+concern_liver.png,Health Concern,3:4,900x1200,"Liver: Liver enzymes, bilirubin and hepatitis markers for liver health."
+concern_joints.png,Health Concern,3:4,900x1200,Joints: Inflammation and uric acid markers for painful or stiff joints.
+concern_bone.png,Health Concern,3:4,900x1200,"Bone: Vitamin D, calcium and bone markers, with DEXA and X-ray options."
+concern_fatigue.png,Health Concern,3:4,900x1200,"Fatigue: Find physical causes of constant tiredness: iron, thyroid, vitamins and stress hormone."
+concern_acidity.png,Health Concern,3:4,900x1200,"Acidity: H. pylori, stool and enzyme tests for acidity, bloating and heartburn."
+concern_cancer.png,Health Concern,3:4,900x1200,"Cancer: Tumour markers and screening tests. These are screens, not a diagnosis."
+concern_anaemia.png,Health Concern,3:4,900x1200,"Anaemia: Blood count, iron, ferritin, B12 and folate to find the cause of low hemoglobin."
+concern_hypertension.png,Health Concern,3:4,900x1200,"Hypertension: Kidney, cholesterol, sugar and electrolyte checks for high blood pressure."
+concern_obesity.png,Health Concern,3:4,900x1200,"Obesity: Sugar, insulin resistance, thyroid and cholesterol checks for weight concerns."
+concern_hormones.png,Health Concern,3:4,900x1200,"Hormones: Reproductive, thyroid and stress hormone panels."
+concern_arthritis.png,Health Concern,3:4,900x1200,"Arthritis: RA factor, anti-CCP, ANA, uric acid and CRP for arthritis workups."
+concern_hepatitis.png,Health Concern,3:4,900x1200,"Hepatitis: Hepatitis A, B, C and E screening and immunity checks."
+concern_immunity.png,Health Concern,3:4,900x1200,"Immunity: Vitamin, mineral and infection-marker checks that reflect your immune health."
+concern_jaundice.png,Health Concern,3:4,900x1200,"Jaundice: Bilirubin, liver enzymes and hepatitis tests for yellow eyes and skin."
+concern_digestion.png,Health Concern,3:4,900x1200,"Digestion: Stool, enzyme and liver tests for digestive complaints."
+concern_infections.png,Health Concern,3:4,900x1200,Infections: Blood and urine tests to detect bacterial and viral infections.
+concern_pregnancy.png,Health Concern,3:4,900x1200,"Pregnancy: Pregnancy confirmation, antenatal profiles, screening and scans."
+concern_infertility.png,Health Concern,3:4,900x1200,"Infertility: Hormone, ovarian-reserve and semen tests for couples planning a baby."
+concern_hair_fall.png,Health Concern,3:4,900x1200,"Hair Fall: Iron, thyroid, vitamin and zinc causes of hair fall."
+concern_skin_care.png,Health Concern,3:4,900x1200,"Skin Care: Vitamin, thyroid and allergy checks for skin and hair problems."
+concern_pcod.png,Health Concern,3:4,900x1200,PCOD: Hormone and insulin-resistance tests for PCOD / PCOS.
+organ_heart.png,Organ,4:3,1200x900,Heart: Heart health tests and scans.
+organ_liver.png,Organ,4:3,1200x900,Liver: Liver function and hepatitis panels.
+organ_kidney.png,Organ,4:3,1200x900,Kidney: Kidney function and urine tests.
+organ_thyroid.png,Organ,4:3,1200x900,Thyroid: Thyroid hormone and antibody panels.
+organ_bone.png,Organ,4:3,1200x900,"Bone: Bone minerals, vitamin D and bone scans."
+organ_stomach.png,Organ,4:3,1200x900,"Stomach: Stomach, gut and H. pylori tests."
+organ_pancreas.png,Organ,4:3,1200x900,Pancreas: Pancreatic enzymes and sugar markers.
+organ_brain.png,Organ,4:3,1200x900,"Brain: Vitamins, metabolic markers, EEG and brain scans."
+organ_lungs.png,Organ,4:3,1200x900,"Lungs: Lung function test, chest imaging and allergy markers."
+organ_reproductive.png,Organ,4:3,1200x900,"Reproductive: Hormone, fertility and pregnancy tests."
+organ_blood.png,Organ,4:3,1200x900,"Blood: Blood count, iron, vitamins and blood disorders."
+lifestyle_alcoholism.png,Lifestyle,3:4,900x1200,"Alcoholism: Liver, pancreas and heart checks for regular drinkers."
+lifestyle_anger.png,Lifestyle,3:4,900x1200,Anger: Stress hormone and heart-risk markers linked to anger and high BP.
+lifestyle_eating_poorly.png,Lifestyle,3:4,900x1200,Eating Poorly: Nutrient gaps from irregular or poor eating.
+lifestyle_heartburn.png,Lifestyle,3:4,900x1200,Heartburn: H. pylori and gut tests for frequent heartburn.
+lifestyle_junk_food.png,Lifestyle,3:4,900x1200,"Junk Food: Sugar, cholesterol and fatty-liver markers for junk-food diets."
+lifestyle_low_iron_diet.png,Lifestyle,3:4,900x1200,"Low Iron Diet: Iron, ferritin and blood count for low-iron diets."
+lifestyle_medicine_overuse.png,Lifestyle,3:4,900x1200,Medicine Overuse: Liver and kidney safety checks for frequent medicine use.
+lifestyle_poor_nutrition.png,Lifestyle,3:4,900x1200,"Poor Nutrition: Vitamin, mineral and protein status."
+lifestyle_sleeplessness.png,Lifestyle,3:4,900x1200,"Sleeplessness: Physical causes of poor sleep: thyroid, cortisol, vitamins."
+lifestyle_smoking.png,Lifestyle,3:4,900x1200,Smoking: Lung and heart-risk checks for smokers.
+lifestyle_stress.png,Lifestyle,3:4,900x1200,"Stress: Stress hormone, thyroid and vitamin check."
+lifestyle_zero_exercise.png,Lifestyle,3:4,900x1200,Zero Exercise: Common health gaps in people who sit all day.
+male_age_up_to_12_yrs.png,Gender & Age - Male,1:1,600x600,Up to 12 yrs: Growth and nutrition checks for children.
+male_age_12_18_yrs.png,Gender & Age - Male,1:1,600x600,"12-18 yrs: Teen growth, vitamin and thyroid checks."
+male_age_18_40_yrs.png,Gender & Age - Male,1:1,600x600,18-40 yrs: Yearly screening for young adults.
+male_age_40_60_yrs.png,Gender & Age - Male,1:1,600x600,"40-60 yrs: Heart, sugar and thyroid focused midlife checks."
+male_age_60_yrs.png,Gender & Age - Male,1:1,600x600,60+ yrs: Full senior screening.
+female_age_up_to_12_yrs.png,Gender & Age - Female,1:1,600x600,Up to 12 yrs: Growth and nutrition checks for children.
+female_age_12_18_yrs.png,Gender & Age - Female,1:1,600x600,"12-18 yrs: Teen growth, vitamin and thyroid checks."
+female_age_18_40_yrs.png,Gender & Age - Female,1:1,600x600,18-40 yrs: Yearly screening for young adults.
+female_age_40_60_yrs.png,Gender & Age - Female,1:1,600x600,"40-60 yrs: Heart, sugar and thyroid focused midlife checks."
+female_age_60_yrs.png,Gender & Age - Female,1:1,600x600,60+ yrs: Full senior screening.
+careplan_women_care.png,Care Plans,4:5,800x1000,"Women Care: Specialised checkups, hormone and screening panels for women."
+careplan_men_care.png,Care Plans,4:5,800x1000,Men Care: Comprehensive checkups and screening panels for men.
+careplan_elderly_care.png,Care Plans,4:5,800x1000,Elderly Care: Senior citizen checkups and monitoring packages.
+careplan_kids_care.png,Care Plans,4:5,800x1000,Kids Care: Smart health checks for children up to 12.
+season_monsoon_fever_season.png,Seasonal,4:3,1200x900,"Monsoon & Fever Season: Fever, dengue and infection panels for the rainy season."
+season_winter.png,Seasonal,4:3,1200x900,"Winter: Vitamin, immunity and heart checks for the cold season."
+season_summer.png,Seasonal,4:3,1200x900,"Summer: Hydration, infection and energy checks for summer."
+scan_x_ray.png,Scans,1:1,600x600,X-Ray: Digital X-rays at partner imaging centres.
+scan_ultrasound.png,Scans,1:1,600x600,"Ultrasound: Abdomen, pelvis, thyroid and pregnancy scans."
+scan_ct_scan.png,Scans,1:1,600x600,"CT Scan: CT scans for brain, chest, abdomen, heart and more."
+scan_mri_scan.png,Scans,1:1,600x600,"MRI Scan: MRI of brain, spine, joints and pelvis."
+scan_heart_lung_tests.png,Scans,1:1,600x600,"Heart & Lung Tests: ECG, echo, stress test, lung function and EEG."
+scan_bone_breast_imaging.png,Scans,1:1,600x600,Bone & Breast Imaging: DEXA bone density and mammography.
+scan_pet_ct.png,Scans,1:1,600x600,PET-CT: Whole-body PET-CT.
+testcat_allergy.png,Test row thumbnail (all tests in this category),1:1,240x240,Category image: Allergy
+testcat_blood_count_basics.png,Test row thumbnail (all tests in this category),1:1,240x240,Category image: Blood Count & Basics
+testcat_blood_disorders.png,Test row thumbnail (all tests in this category),1:1,240x240,Category image: Blood Disorders
+testcat_bone_breast_imaging.png,Test row thumbnail (all tests in this category),1:1,240x240,Category image: Bone & Breast Imaging
+testcat_ct_scan.png,Test row thumbnail (all tests in this category),1:1,240x240,Category image: CT Scan
+testcat_cancer_markers.png,Test row thumbnail (all tests in this category),1:1,240x240,Category image: Cancer Markers
+testcat_cardiac_coagulation.png,Test row thumbnail (all tests in this category),1:1,240x240,Category image: Cardiac & Coagulation
+testcat_dna_genetics.png,Test row thumbnail (all tests in this category),1:1,240x240,Category image: DNA & Genetics
+testcat_diabetes.png,Test row thumbnail (all tests in this category),1:1,240x240,Category image: Diabetes
+testcat_digestive_stool.png,Test row thumbnail (all tests in this category),1:1,240x240,Category image: Digestive & Stool
+testcat_fever_infection.png,Test row thumbnail (all tests in this category),1:1,240x240,Category image: Fever & Infection
+testcat_food_intolerance.png,Test row thumbnail (all tests in this category),1:1,240x240,Category image: Food Intolerance
+testcat_heart_cholesterol.png,Test row thumbnail (all tests in this category),1:1,240x240,Category image: Heart & Cholesterol
+testcat_heart_lung_tests.png,Test row thumbnail (all tests in this category),1:1,240x240,Category image: Heart & Lung Tests
+testcat_hepatitis_viral.png,Test row thumbnail (all tests in this category),1:1,240x240,Category image: Hepatitis & Viral
+testcat_hormones.png,Test row thumbnail (all tests in this category),1:1,240x240,Category image: Hormones
+testcat_infection_screening_std.png,Test row thumbnail (all tests in this category),1:1,240x240,Category image: Infection Screening (STD)
+testcat_joint_autoimmune.png,Test row thumbnail (all tests in this category),1:1,240x240,Category image: Joint & Autoimmune
+testcat_kidney_urine.png,Test row thumbnail (all tests in this category),1:1,240x240,Category image: Kidney & Urine
+testcat_liver.png,Test row thumbnail (all tests in this category),1:1,240x240,Category image: Liver
+testcat_mri_scan.png,Test row thumbnail (all tests in this category),1:1,240x240,Category image: MRI Scan
+testcat_pet_ct.png,Test row thumbnail (all tests in this category),1:1,240x240,Category image: PET-CT
+testcat_pregnancy_fertility.png,Test row thumbnail (all tests in this category),1:1,240x240,Category image: Pregnancy & Fertility
+testcat_thyroid.png,Test row thumbnail (all tests in this category),1:1,240x240,Category image: Thyroid
+testcat_trace_elements.png,Test row thumbnail (all tests in this category),1:1,240x240,Category image: Trace Elements
+testcat_ultrasound.png,Test row thumbnail (all tests in this category),1:1,240x240,Category image: Ultrasound
+testcat_vitamins_minerals.png,Test row thumbnail (all tests in this category),1:1,240x240,Category image: Vitamins & Minerals
+testcat_x_ray.png,Test row thumbnail (all tests in this category),1:1,240x240,Category image: X-Ray
+pkg_corporate.png,Package card corner image,1:1,240x240,Package group illustration: corporate
+pkg_couple.png,Package card corner image,1:1,240x240,Package group illustration: couple
+pkg_general.png,Package card corner image,1:1,240x240,Package group illustration: general
+pkg_kids.png,Package card corner image,1:1,240x240,Package group illustration: kids
+pkg_men.png,Package card corner image,1:1,240x240,Package group illustration: men
+pkg_organ_blood.png,Package card corner image,1:1,240x240,Package group illustration: organ blood
+pkg_organ_bone.png,Package card corner image,1:1,240x240,Package group illustration: organ bone
+pkg_organ_brain.png,Package card corner image,1:1,240x240,Package group illustration: organ brain
+pkg_organ_heart.png,Package card corner image,1:1,240x240,Package group illustration: organ heart
+pkg_organ_kidney.png,Package card corner image,1:1,240x240,Package group illustration: organ kidney
+pkg_organ_liver.png,Package card corner image,1:1,240x240,Package group illustration: organ liver
+pkg_organ_lungs.png,Package card corner image,1:1,240x240,Package group illustration: organ lungs
+pkg_organ_pancreas.png,Package card corner image,1:1,240x240,Package group illustration: organ pancreas
+pkg_organ_stomach.png,Package card corner image,1:1,240x240,Package group illustration: organ stomach
+pkg_organ_thyroid.png,Package card corner image,1:1,240x240,Package group illustration: organ thyroid
+pkg_pregnancy.png,Package card corner image,1:1,240x240,Package group illustration: pregnancy
+pkg_season_monsoon.png,Package card corner image,1:1,240x240,Package group illustration: season monsoon
+pkg_season_summer.png,Package card corner image,1:1,240x240,Package group illustration: season summer
+pkg_season_winter.png,Package card corner image,1:1,240x240,Package group illustration: season winter
+pkg_senior.png,Package card corner image,1:1,240x240,Package group illustration: senior
+pkg_women.png,Package card corner image,1:1,240x240,Package group illustration: women
+allergy_insects.png,Allergy card photo,1:1,600x600,"Allergy photo: Insects. Soft background, friendly, no distressing imagery"
+allergy_grass.png,Allergy card photo,1:1,600x600,"Allergy photo: Grass. Soft background, friendly, no distressing imagery"
+allergy_moulds_yeast.png,Allergy card photo,1:1,600x600,"Allergy photo: Moulds & Yeast. Soft background, friendly, no distressing imagery"
+allergy_veg_non_veg.png,Allergy card photo,1:1,600x600,"Allergy photo: Veg & Non-Veg. Soft background, friendly, no distressing imagery"
+allergy_drugs.png,Allergy card photo,1:1,600x600,"Allergy photo: Drugs. Soft background, friendly, no distressing imagery"
+allergy_pets.png,Allergy card photo,1:1,600x600,"Allergy photo: Pets. Soft background, friendly, no distressing imagery"
+allergy_dust_mites.png,Allergy card photo,1:1,600x600,"Allergy photo: Dust & Mites. Soft background, friendly, no distressing imagery"
+allergy_trees_weeds.png,Allergy card photo,1:1,600x600,"Allergy photo: Trees & Weeds. Soft background, friendly, no distressing imagery"
+allergy_total_ige.png,Allergy card photo,1:1,600x600,"Allergy photo: Total IgE. Soft background, friendly, no distressing imagery"
+foodintolerance_test.png,Food Intolerance card,4:3,1200x900,Fresh foods on a bright teal panel
+allergy_landing_hero.jpg,Allergy landing hero,16:9,1600x900,"Calm hero: person breathing easy outdoors, space for text"

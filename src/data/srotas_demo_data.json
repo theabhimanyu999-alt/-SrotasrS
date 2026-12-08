@@ -1,0 +1,291 @@
+{
+ "_note": "Seed dataset. Tests and packages live in srotas_catalogue.json. All labs, doctors, registration numbers are placeholder records.",
+ "city": "Delhi",
+ "serviceable_pincodes": [
+  "110016",
+  "110017",
+  "110049",
+  "110024",
+  "110048",
+  "110025"
+ ],
+ "labs": [
+  {
+   "id": "lab1",
+   "name": "City Diagnostics Lab",
+   "accreditation": "",
+   "report_time_hours": 24,
+   "home_collection": true
+  },
+  {
+   "id": "lab2",
+   "name": "Capital Pathology Centre",
+   "accreditation": "",
+   "report_time_hours": 12,
+   "home_collection": true
+  }
+ ],
+ "collection_centres": [
+  {
+   "id": "c1",
+   "name": "Green Park Collection Centre",
+   "address": "A-12, Green Park Main Market, New Delhi 110016",
+   "metro": "Green Park",
+   "hours": "6:30 AM - 8:00 PM",
+   "free_pickup": true
+  },
+  {
+   "id": "c2",
+   "name": "Saket Collection Centre",
+   "address": "Near Select Citywalk, Saket, New Delhi 110017",
+   "metro": "Saket",
+   "hours": "6:30 AM - 8:00 PM",
+   "free_pickup": true
+  }
+ ],
+ "slots_home_collection": [
+  "06:00-07:00",
+  "07:00-08:00",
+  "08:00-09:00",
+  "09:00-10:00",
+  "10:00-11:00"
+ ],
+ "doctors": [
+  {
+   "id": "d1",
+   "name": "Dr. Anita Verma",
+   "specialty": "General Physician",
+   "degrees": "MBBS, MD (Medicine)",
+   "experience_years": 14,
+   "languages": [
+    "Hindi",
+    "English"
+   ],
+   "fee": 700,
+   "clinic": "Gulmohar Health Clinic",
+   "address": "A-12, Green Park Main, New Delhi 110016",
+   "metro": "Green Park",
+   "timings": "Mon-Sat 09:30-12:30, 17:00-20:00",
+   "gender": "Female"
+  },
+  {
+   "id": "d2",
+   "name": "Dr. Rohan Mehta",
+   "specialty": "Diabetes and Hormones",
+   "degrees": "MBBS, MD, DM (Endocrinology)",
+   "experience_years": 11,
+   "languages": [
+    "Hindi",
+    "English",
+    "Punjabi"
+   ],
+   "fee": 1200,
+   "clinic": "Saket City Care Centre",
+   "address": "B-9, Saket District Centre, New Delhi 110017",
+   "metro": "Saket",
+   "timings": "Mon-Fri 10:00-13:00",
+   "gender": "Male"
+  },
+  {
+   "id": "d3",
+   "name": "Dr. Sunita Rao",
+   "specialty": "Women's Health",
+   "degrees": "MBBS, MS (Obstetrics & Gynaecology)",
+   "experience_years": 18,
+   "languages": [
+    "Hindi",
+    "English"
+   ],
+   "fee": 1000,
+   "clinic": "Hauz Khas Medical Suites",
+   "address": "D-21, Hauz Khas Enclave, New Delhi 110016",
+   "metro": "Hauz Khas",
+   "timings": "Mon-Sat 10:00-13:00, 17:20-20:20",
+   "gender": "Female"
+  },
+  {
+   "id": "d4",
+   "name": "Dr. Arjun Kapoor",
+   "specialty": "Child Health",
+   "degrees": "MBBS, MD (Paediatrics)",
+   "experience_years": 9,
+   "languages": [
+    "Hindi",
+    "English"
+   ],
+   "fee": 800,
+   "clinic": "Malviya Nagar Family Clinic",
+   "address": "H-6, Malviya Nagar Main Market, New Delhi 110017",
+   "metro": "Malviya Nagar",
+   "timings": "Mon-Sat 09:45-12:45, 17:00-20:00",
+   "gender": "Male"
+  },
+  {
+   "id": "d5",
+   "name": "Dr. Neha Sethi",
+   "specialty": "Skin and Hair",
+   "degrees": "MBBS, MD (Dermatology)",
+   "experience_years": 8,
+   "languages": [
+    "Hindi",
+    "English"
+   ],
+   "fee": 900,
+   "clinic": "Defence Colony Specialist Clinic",
+   "address": "F-17, Defence Colony, New Delhi 110024",
+   "metro": "Lajpat Nagar",
+   "timings": "Tue-Sat 10:15-13:15, 16:45-19:45",
+   "gender": "Female"
+  },
+  {
+   "id": "d6",
+   "name": "Dr. Vikram Singh",
+   "specialty": "Bones and Joints",
+   "degrees": "MBBS, MS (Orthopaedics)",
+   "experience_years": 16,
+   "languages": [
+    "Hindi",
+    "English"
+   ],
+   "fee": 1100,
+   "clinic": "Kailash Wellness Polyclinic",
+   "address": "C-45, Greater Kailash I, New Delhi 110048",
+   "metro": "Kailash Colony",
+   "timings": "Mon-Sat 10:00-13:00",
+   "gender": "Male"
+  }
+ ],
+ "sample_slots_clinic": [
+  "10:00",
+  "10:20",
+  "10:40",
+  "11:00",
+  "11:20",
+  "17:00",
+  "17:20",
+  "17:40"
+ ],
+ "demo_user": {
+  "name": "Rahul Sharma",
+  "dob": "1990-05-14",
+  "gender": "Male",
+  "pincode": "110016",
+  "family": [
+   {
+    "name": "Meena Sharma",
+    "relation": "Mother",
+    "dob": "1962-02-03",
+    "gender": "Female"
+   },
+   {
+    "name": "Anil Sharma",
+    "relation": "Father",
+    "dob": "1958-09-21",
+    "gender": "Male"
+   }
+  ]
+ },
+ "demo_order": {
+  "id": "ORD-1001",
+  "type": "home_collection",
+  "collectionMode": "home",
+  "collectionFee": 0,
+  "subtotal": 1499,
+  "total": 1499,
+  "patient": "Rahul Sharma",
+  "address": "A-14, Green Park Main, New Delhi 110016",
+  "labName": "City Diagnostics Lab",
+  "otp": "4829",
+  "date": "Today",
+  "reportExpectedTime": "Today, 8:30 PM",
+  "prescriptionId": "RX-9082",
+  "items": [
+   "Full Body Checkup"
+  ],
+  "slot": "07:00-08:00 AM",
+  "status": "Collector assigned",
+  "exception": "none",
+  "timeline": [
+   "Booked",
+   "Collector assigned",
+   "Sample collected",
+   "Received at lab",
+   "Processing",
+   "Report ready"
+  ],
+  "stepTimes": {
+   "booked": "Yesterday, 9:00 PM",
+   "assigned": "Yesterday, 9:30 PM",
+   "collected": "About 7:30 AM",
+   "at_lab": "About 9:30 AM",
+   "testing": "About 11:00 AM",
+   "ready": "About 8:30 PM"
+  },
+  "collector": {
+   "name": "Imran",
+   "phone": "+91 98765 43210"
+  }
+ },
+ "demo_report": {
+  "patient": "Rahul Sharma",
+  "date": "2026-09-20",
+  "lab": "City Diagnostics Lab",
+  "values": [
+   {
+    "test": "HbA1c",
+    "value": 5.9,
+    "unit": "%",
+    "range_low": 4.0,
+    "range_high": 5.6,
+    "status": "above"
+   },
+   {
+    "test": "Hemoglobin",
+    "value": 14.2,
+    "unit": "g/dL",
+    "range_low": 13.0,
+    "range_high": 17.0,
+    "status": "in"
+   },
+   {
+    "test": "Total Cholesterol",
+    "value": 214,
+    "unit": "mg/dL",
+    "range_low": 0,
+    "range_high": 200,
+    "status": "above"
+   },
+   {
+    "test": "Vitamin D",
+    "value": 18,
+    "unit": "ng/mL",
+    "range_low": 30,
+    "range_high": 100,
+    "status": "below"
+   },
+   {
+    "test": "TSH",
+    "value": 2.4,
+    "unit": "mIU/L",
+    "range_low": 0.4,
+    "range_high": 4.0,
+    "status": "in"
+   }
+  ],
+  "history_hba1c": [
+   {
+    "date": "2025-09-18",
+    "value": 5.6
+   },
+   {
+    "date": "2026-03-10",
+    "value": 5.8
+   },
+   {
+    "date": "2026-09-20",
+    "value": 5.9
+   }
+  ],
+  "disclaimer": "Ranges are as printed by the lab. This is not a diagnosis. Please discuss your results with a doctor."
+ }
+}

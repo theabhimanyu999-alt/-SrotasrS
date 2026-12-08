@@ -1,0 +1,9 @@
+export { AdminPortal } from './AdminPortal';
+export { AdminClinicDeskPage } from './AdminClinicDeskPage';
+export { AdminDoctorsListPage } from './AdminDoctorsListPage';
+export { AdminDoctorWizardPage } from './AdminDoctorWizardPage';
+export { AdminScheduleBuilderPage } from './AdminScheduleBuilderPage';
+export { AdminGoLivePage } from './AdminGoLivePage';
+export { AdminReviewsPage } from './AdminReviewsPage';
+export { AdminRefundsPage } from './AdminRefundsPage';
+export { AdminSettingsPage } from './AdminSettingsPage';
